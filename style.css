@@ -1,0 +1,122 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F6F6F6;
+}
+
+.nav_bar {
+    background-color: white;
+    width: 90vw;
+    border-radius: 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 100px;
+    padding: 5px 0px;
+}
+
+.nav_bar_text {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    gap: 20px;
+}
+
+.nav_bar_text_a {
+    color: #074049;
+    text-decoration: none;
+    padding-right: 50px;
+}
+
+.menu{
+    margin-right: 150px;
+}
+
+.dark_mode_btn {
+    background-color: #0FB1AC;
+    border-radius: 90px;
+    border: none;
+    padding: 15px 20px;
+    color: white;
+    margin-right: 50px;
+
+}
+
+.logo {
+    width: 108px;
+    height: 38px;
+    margin-left: 20px;
+}
+.section_img{
+    width: 500px;
+    height: 450px;
+    margin-top: 100px;
+    margin-left: 250px;
+}
+.section_mainpart{
+    background-color: white;
+    width: 500px;
+    height: 450px;
+    margin-top: 100px;
+    margin-right: 50px;
+    border-radius: 0px 55px 55px 0px;
+}
+.section_div{
+    display: flex;
+    flex-direction: row;
+}
+.main_part_h1{
+    color: #0FB1AC;
+    font-size: 55px;
+    width: 80%;
+    margin-top: 50px;
+    margin-left: 50px;
+}
+.main_part_p{
+    font-weight:bold;
+    font-size: 20px;
+    margin-top: 10px;
+    margin-left: 50px;
+    color: #074049;
+}
+.input_name{
+    width: 380px;
+    height: 30px;
+    margin-left: 50px;
+    margin-top: 20px;
+    color: #0FB1AC;
+    border-radius: 55px;
+    padding: 10px 10px;
+}
+.input_code{
+    height: 30px;
+    width: 40px;
+    /* display: block; */
+    margin-left: 50px;
+    margin-top: 20px;
+    border-radius: 55px;
+    color: #0FB1AC;
+}
+.input_phonenumber{
+    margin-left: 30px;
+    width: 300px;
+    padding: 10px 10px;
+    border-radius: 55px;
+    color: #0FB1AC;
+}
+.input_location{
+    width: 380px;
+    height: 30px;
+    margin-left: 50px;
+    margin-top: 20px;
+    color: #0FB1AC;
+    border-radius: 55px;
+    padding: 10px 10px;
+}
+.order_now_btn{
+    
+}
